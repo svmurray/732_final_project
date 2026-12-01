@@ -42,6 +42,9 @@
 
 ## 1. Serving Output
 [DDL to create a serving object directly from the curated object](https://github.com/svmurray/732_final_project/blob/main/sql/98_P3_DDL.sql)
+Used by an HR oversight manager to look at the largest change in YoY identity rates of new hires. One row represents one Gender-Year-Workforce-Identity Group, its current year Hiring Rate, and the change since the previous year as a multiplier of the previous year (i.e. from 25% to 50%, the YoY would show a value of 2.0). 
+
+State who uses it and what one row means. Add the Serving step to the run order in your P2 build note and link to the SQL.
 
 ## 2. Numeric Check
 [SQL to retrieve the highest YoY hiring identity group increase, and verify the Previous Year, Current Year, and Change values are as expected](https://github.com/svmurray/732_final_project/blob/main/sql/05_value_check.sql)
