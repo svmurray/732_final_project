@@ -37,3 +37,15 @@
 | -- | -- | -- | -- | -- |
 | Hiring Rate over 100% | [04_acceptance.sql lines 3-13](https://github.com/svmurray/732_final_project/blob/main/sql/04_acceptance.sql) | 0 | 0 | This indicates that no rows are out of bounds. Any rows that fail the check should not be included, but would be symptomatic of a larger issue, so the curation check raises errors if/when failures occur |
 | Non-identified group | [04_acceptance.sql lines 15-22](https://github.com/svmurray/732_final_project/blob/main/sql/04_acceptance.sql) | 0 | 0 | This indicates that no rows are out of bounds. Any rows that fail the check should not be included, but would be symptomatic of a larger issue, so the curation check raises errors if/when failures occur |
+
+# 4. Serving
+
+## 1. Serving Output
+[DDL to create a serving object directly from the curated object](https://github.com/svmurray/732_final_project/blob/main/sql/98_P3_DDL.sql)
+
+## 2. Numeric Check
+[SQL to retrieve the highest YoY hiring identity group increase, and verify the Previous Year, Current Year, and Change values are as expected](https://github.com/svmurray/732_final_project/blob/main/sql/05_value_check.sql)
+The column `racial_hiring_change_rate` contains the pivoted values available in the 5 serving columns `race_black_change, race_asian_change, race_hispanic_latinx_change, race_native_american_change, race_white_change`
+
+## 3. Update a Value
+Using the code in this [file](https://github.com/svmurray/732_final_project/blob/main/sql/07_change_value.sql), I updated the value of 2022/Leadership/Women `hiring_rate_asian` to 0.99 in 2022, which is a technically allowable value, but would represent the new highest YoY hiring rate increase of an identity group from 1.75 to 14.55, which was seen in the Serving Table after the Curation was re-run.
